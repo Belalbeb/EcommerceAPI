@@ -1,0 +1,33 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Rider project files
+.idea/
+
+# VS Code
+.vscode/
+
+# ASP.NET Core Secrets
+secrets.json
+
+# ASP.NET config
+appsettings.Development.json
+appsettings.Local.json
+
+# Database files
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Publish directory
+wwwroot/

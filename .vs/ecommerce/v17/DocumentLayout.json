@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|c:\\users\\belal\\onedrive\\desktop\\asp.net projects\\ecommerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|c:\\users\\belal\\onedrive\\desktop\\asp.net projects\\ecommerce\\controllers\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|solutionrelative:controllers\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|c:\\users\\belal\\onedrive\\desktop\\asp.net projects\\ecommerce\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|c:\\users\\belal\\onedrive\\desktop\\asp.net projects\\ecommerce\\controllers\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|solutionrelative:controllers\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|c:\\users\\belal\\onedrive\\desktop\\asp.net projects\\ecommerce\\models\\ecommcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|solutionrelative:models\\ecommcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|c:\\users\\belal\\onedrive\\desktop\\asp.net projects\\ecommerce\\dto\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|solutionrelative:dto\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|c:\\users\\belal\\onedrive\\desktop\\asp.net projects\\ecommerce\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C3B62E5-4953-40D8-AB61-4DD5F096BEE2}|ecommerce.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:13:35.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Controllers\\User.cs",
+              "RelativeDocumentMoniker": "Controllers\\User.cs",
+              "ToolTip": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Controllers\\User.cs",
+              "RelativeToolTip": "Controllers\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:10:17.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T19:10:02.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EcommContext.cs",
+              "DocumentMoniker": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Models\\EcommContext.cs",
+              "RelativeDocumentMoniker": "Models\\EcommContext.cs",
+              "ToolTip": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Models\\EcommContext.cs",
+              "RelativeToolTip": "Models\\EcommContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T18:59:27.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddToCartDto.cs",
+              "DocumentMoniker": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Dto\\AddToCartDto.cs",
+              "RelativeDocumentMoniker": "Dto\\AddToCartDto.cs",
+              "ToolTip": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Dto\\AddToCartDto.cs",
+              "RelativeToolTip": "Dto\\AddToCartDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T18:57:36.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Controllers\\Card.cs",
+              "RelativeDocumentMoniker": "Controllers\\Card.cs",
+              "ToolTip": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Controllers\\Card.cs",
+              "RelativeToolTip": "Controllers\\Card.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowFAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T18:50:07.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\belal\\OneDrive\\Desktop\\asp.net projects\\ecommerce\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAoAAAAA//////8fwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T18:48:53.255Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
